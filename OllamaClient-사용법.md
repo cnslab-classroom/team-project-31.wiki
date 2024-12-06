@@ -8,7 +8,7 @@
 
 
 ### 영상
-(4번 작업은 생략됨)
-https://github.com/user-attachments/assets/c02c60a1-c7b1-4a9e-9c7b-1d4ea8bc1412
 
+https://github.com/user-attachments/assets/c02c60a1-c7b1-4a9e-9c7b-1d4ea8bc1412
+(4번 작업은 생략됨)
 
